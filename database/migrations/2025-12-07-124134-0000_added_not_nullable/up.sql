@@ -1,0 +1,15 @@
+-- Your SQL goes here
+
+ALTER TABLE bookmark
+    ALTER COLUMN userid SET DEFAULT 1,
+    ALTER COLUMN userid SET NOT NULL,
+    ALTER COLUMN postid SET DEFAULT 1,
+    ALTER COLUMN postid SET NOT NULL;
+
+ALTER TABLE likes
+    ALTER COLUMN userid SET DEFAULT 1,
+    ALTER COLUMN userid SET NOT NULL,
+    ALTER COLUMN postid SET DEFAULT 1,
+    ALTER COLUMN postid SET NOT NULL;
+
+

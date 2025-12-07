@@ -1,0 +1,8 @@
+ALTER TABLE post
+    ADD COLUMN userid INT NOT NULL DEFAULT 1 ; 
+
+ALTER TABLE post 
+    ADD CONSTRAINT post_userid_fkey
+    FOREIGN KEY (userid) REFERENCES users(id)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE;
